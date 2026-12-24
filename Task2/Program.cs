@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-
+namespace Task2;
 class Program
 {
     static void Main()
@@ -27,11 +27,13 @@ class Program
             {
                 case 'P':
                     if (numbers.Count == 0)
-                        Console.WriteLine("the list is empty");
+                        Console.WriteLine("[] - the list is empty");
                     else
                     {
+                        Console.WriteLine("[");
                         for (int i = 0; i < numbers.Count; i++)
                             Console.Write(numbers[i] + " ");
+                        Console.WriteLine("]");
                     }
                     break;
 
